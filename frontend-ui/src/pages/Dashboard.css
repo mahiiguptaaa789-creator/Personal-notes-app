@@ -1,0 +1,173 @@
+/* Main Dashboard */
+.dashboard {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f4f7ff;
+  font-family: Arial, sans-serif;
+  color: #263238;
+  box-sizing: border-box;
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.dashboard-header h1 {
+  color: #244fc4;
+  font-size: 32px;
+  margin: 0;
+}
+
+/* Buttons */
+.dashboard button {
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  background: #315bd6;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.dashboard button:hover {
+  background: #193fae;
+  transform: translateY(-2px);
+}
+
+/* My Notes Heading */
+.dashboard h2 {
+  margin-bottom: 20px;
+  color: #263238;
+}
+
+/* Search Box */
+.search-input {
+  width: 100%;
+  max-width: 700px;
+  padding: 14px;
+  margin-bottom: 25px;
+  border: 1px solid #d5dbea;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  outline: none;
+  background: white;
+}
+
+.search-input:focus {
+  border-color: #315bd6;
+  box-shadow: 0 0 6px rgba(49, 91, 214, 0.2);
+}
+
+/* Add Note Form */
+.note-form {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 700px;
+  margin-bottom: 35px;
+  box-sizing: border-box;
+}
+
+.note-form input,
+.note-form textarea {
+  padding: 13px;
+  border: 1px solid #d5dbea;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: #315bd6;
+}
+
+.note-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* Notes Grid */
+.notes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Note Card */
+.note-card {
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #315bd6;
+  overflow-wrap: anywhere;
+  transition: 0.3s;
+}
+
+.note-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.note-card h3 {
+  color: #315bd6;
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.note-subject {
+  color: #777;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.note-card p {
+  line-height: 1.6;
+}
+
+/* Edit and Delete Buttons */
+.note-card button {
+  margin-right: 10px;
+  margin-top: 12px;
+}
+
+/* Error Message */
+.error-message {
+  color: #d32f2f;
+  background: #ffeaea;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: 700px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 18px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 24px;
+  }
+
+  .note-form {
+    padding: 18px;
+  }
+
+  .notes-list {
+    grid-template-columns: 1fr;
+  }
+}
